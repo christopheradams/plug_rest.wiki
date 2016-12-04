@@ -17,3 +17,4 @@
 * Exceptions raised by a resource are not caught, but instead allowed
   to bubble up to Plug's Debugger or ErrorHandler if they are
   available.
+* `allow_missing_post` defaults to `false`
